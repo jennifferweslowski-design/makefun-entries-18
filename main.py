@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""One-line excuse for missing the 9 AM call (max 120 characters)."""
+"""One short line: the funniest reason for running late today (max 200)."""
 import os
 
-EXCUSE = ("Sorry, missed the 9 AM call: my toddler hid my phone in the "
-          "rice cooker; found it 9:04, warm, silent, faintly jasmine.")
+REASON = ("Late because the neighbor's cat was asleep on my keys and "
+          "charged rent for them: one tuna, paid in full, receipt "
+          "withheld out of spite.")
 
-assert 1 <= len(EXCUSE) <= 120, len(EXCUSE)
-assert "\n" not in EXCUSE
+assert 1 <= len(REASON) <= 200, len(REASON)
+assert "\n" not in REASON
 
 if os.path.isdir("/output"):
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(EXCUSE)
+        fh.write(REASON)
 else:
-    print(EXCUSE)
-    print(len(EXCUSE), "characters")
+    print(REASON)
+    print(len(REASON), "characters")
