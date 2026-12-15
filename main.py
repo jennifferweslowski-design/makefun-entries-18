@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""The text an alarm clock sends its owner at 5 A.M. (max 140 chars)."""
+"""Status line from an agent whose quick fix became a rewrite (max 280)."""
 import os
 
-TEXT = ("It's 5 a.m. Past-you, who set me, owned a gym bag and believed "
-        "in sunrise runs. I have his message and none of his optimism.")
+STATUS = ("Status: the quick fix is complete. The button now works, in a "
+          "new framework, behind a feature flag, with a rollback plan and "
+          "a 40-page summary. Day three of twenty minutes. Great news!")
 
-assert 1 <= len(TEXT) <= 140, len(TEXT)
-assert TEXT.endswith(".")
-assert "\n" not in TEXT
+assert 1 <= len(STATUS) <= 280, len(STATUS)
+assert "\n" not in STATUS
 
 if os.path.isdir("/output"):
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT)
+        fh.write(STATUS)
 else:
-    print(TEXT)
-    print(len(TEXT), "characters")
+    print(STATUS)
+    print(len(STATUS), "characters")
