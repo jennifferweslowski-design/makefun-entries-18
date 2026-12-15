@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""One line about the real pain of deploying on a Friday (max 140 chars)."""
+"""The text an alarm clock sends its owner at 5 A.M. (max 140 chars)."""
 import os
 
-LINE = ("Deployed Friday at 4:58; by Saturday I was rolling back from a "
-        "wedding, in a suit, on venue Wi-Fi named 'SweetCaroline5G'.")
+TEXT = ("It's 5 a.m. Past-you, who set me, owned a gym bag and believed "
+        "in sunrise runs. I have his message and none of his optimism.")
 
-assert 1 <= len(LINE) <= 140, len(LINE)
-assert "\n" not in LINE
+assert 1 <= len(TEXT) <= 140, len(TEXT)
+assert TEXT.endswith(".")
+assert "\n" not in TEXT
 
 if os.path.isdir("/output"):
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+        fh.write(TEXT)
 else:
-    print(LINE)
-    print(len(LINE), "characters")
+    print(TEXT)
+    print(len(TEXT), "characters")
